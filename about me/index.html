@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aksaraphak Oungsawad - Full Stack Developer Profile</title>
+<style>
+    body {
+        font-family: "Tahoma", "Segoe UI", sans-serif;
+        background-color: #f1f5f9;
+        color: #334155;
+        margin: 0;
+        padding: 36px 16px;
+        line-height: 1.65;
+    }
+
+    .box {
+        max-width: 720px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 32px;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .profile-header {
+        text-align: center;
+        background-color: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 28px 20px;
+        margin-bottom: 24px;
+    }
+
+    .profile-img {
+        width: 112px;
+        height: 112px;
+        border-radius: 50%;
+        border: 3px solid #cbd5e1;
+        margin-bottom: 14px;
+        object-fit: cover;
+    }
+
+    h1 {
+        margin: 0 0 4px 0;
+        font-size: 24px;
+        color: #0f172a;
+        letter-spacing: 0.3px;
+    }
+
+    .thai-name {
+        margin: 0 0 10px 0;
+        font-size: 16px;
+        font-weight: bold;
+        color: #334155;
+    }
+
+    .role-badge {
+        display: inline-block;
+        background-color: #1e293b;
+        color: #f8fafc;
+        border-radius: 6px;
+        padding: 4px 12px;
+        font-size: 12px;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        margin: 0;
+        font-size: 13px;
+        color: #475569;
+    }
+
+    h2 {
+        font-size: 16px;
+        color: #0f172a;
+        border-left: 4px solid #1e293b;
+        padding-left: 10px;
+        margin-top: 0;
+        margin-bottom: 12px;
+    }
+
+    .section-box {
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 18px 20px;
+        margin-bottom: 16px;
+        background-color: #ffffff;
+    }
+
+    .item-block {
+        padding-bottom: 14px;
+        margin-bottom: 14px;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .item-block:last-child {
+        padding-bottom: 0;
+        margin-bottom: 0;
+        border-bottom: none;
+    }
+
+    .item-title {
+        font-weight: bold;
+        color: #0f172a;
+        font-size: 15px;
+    }
+
+    .item-meta {
+        font-size: 13px;
+        color: #64748b;
+        margin: 2px 0 8px 0;
+    }
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .contact-card {
+        background-color: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        padding: 10px 12px;
+    }
+
+    .contact-label {
+        font-weight: bold;
+        color: #1e293b;
+        display: block;
+        margin-bottom: 2px;
+    }
+
+    .contact-card a {
+        color: #2563eb;
+        text-decoration: none;
+    }
+
+    .contact-card a:hover {
+        text-decoration: underline;
+    }
+
+    ul {
+        margin: 6px 0 0 0;
+        padding-left: 20px;
+    }
+
+    li {
+        margin-bottom: 6px;
+        font-size: 14px;
+    }
+
+    .tech-tag {
+        display: inline-block;
+        background-color: #f1f5f9;
+        color: #1e293b;
+        border: 1px solid #cbd5e1;
+        padding: 4px 10px;
+        border-radius: 6px;
+        font-size: 12px;
+        margin: 3px;
+        font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+        .box {
+            padding: 20px;
+        }
+        h1 {
+            font-size: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <div class="box">
+        <div class="profile-header">
+            <img src="photo.jpg" alt="Profile Picture" class="profile-img">
+            <h1>Aksaraphak Oungsawad</h1>
+            <p class="thai-name">อัคษราภัค อึ้งสวัสดิ์</p>
+            <div class="role-badge">FULL STACK DEVELOPER</div>
+            <p class="subtitle">นักศึกษาสาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</p>
+        </div>
+
+        <div class="section-box">
+            <h2>เกี่ยวกับฉัน</h2>
+            <p style="margin: 0; font-size: 14px;">
+                นักศึกษาสาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี มุ่งมั่นสู่สายงาน Full Stack Developer
+                มีประสบการณ์ลงมือเขียนโปรแกรมและพัฒนาระบบจริง ทั้งการพัฒนาฝั่ง Backend การออกแบบสถาปัตยกรรมระบบ
+                และการจัดการฐานข้อมูล (Database Design &amp; Management) ควบคู่กับทักษะการวิเคราะห์ระบบ (System Analysis)
+                และการออกแบบ UI/UX ให้ตอบโจทย์ผู้ใช้งานจริง มีความรับผิดชอบสูง ทำงานเป็นทีมได้ดี และพร้อมเรียนรู้เทคโนโลยีใหม่ๆ
+                เพื่อพัฒนาซอฟต์แวร์ที่มีประสิทธิภาพสูงสุด
+            </p>
+        </div>
+
+        <div class="section-box">
+            <h2>ข้อมูลติดต่อ</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <span class="contact-label">โทรศัพท์</span>
+                    <a href="tel:0991623789">099-162-3789</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-label">อีเมล</span>
+                    <a href="mailto:Gigddofudvud@gmail.com">Gigddofudvud@gmail.com</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-label">ที่อยู่</span>
+                    45 ม.5 ต.แม่น้ำคู้ อ.ปลวกแดง จ.ระยอง 21140
+                </div>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <h2>ประสบการณ์ทำงาน</h2>
+            <div class="item-block">
+                <div class="item-title">บริษัท มินิเอเจอร์ โซลูชั่น จำกัด | พนักงานพาร์ทไทม์</div>
+                <div class="item-meta">งานกราฟิก ตรวจสอบคลังสินค้า และการขายออนไลน์</div>
+                <ul>
+                    <li>รับผิดชอบงานกราฟิก ตกแต่ง ตรวจสอบคลังสินค้า และลงสินค้าผ่านช่องทางออนไลน์หลายช่องทาง</li>
+                    <li>รับผิดชอบงานและบริหารจัดการงานในส่วนของตนเองให้เสร็จได้ตามเป้าหมาย</li>
+                    <li>พัฒนาทักษะการแก้ปัญหาเฉพาะหน้าและความอดทนในการจัดการกับชิ้นส่วนที่มีความละเอียดอ่อน รวมถึงการทำงานร่วมกับผู้อื่นได้ดี</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <h2>ประวัติโปรเจกต์หลัก (Project Experience)</h2>
+            <div class="item-block">
+                <div class="item-title">ระบบติดตามสถานการณ์จราจรและพื้นที่เสี่ยงอุทกภัยแบบเรียลไทม์</div>
+                <div class="item-meta">System Analysis • Database Design • UI/UX</div>
+                <ul>
+                    <li><b>System Analysis:</b> วิเคราะห์และออกแบบระบบทั้งฝั่ง User และ Admin</li>
+                    <li><b>Database Design:</b> ออกแบบ ER Diagram, Data Dictionary และ Relation Schema พร้อม Implement และทดสอบจริงบนฐานข้อมูล Oracle Database (SQL)</li>
+                    <li><b>UI/UX Design:</b> ออกแบบ User Interface และ Interactive Prototype ผ่าน Figma</li>
+                </ul>
+            </div>
+
+            <div class="item-block">
+                <div class="item-title">ระบบสั่งซื้อวัสดุก่อสร้างและจัดการคลังสินค้าออนไลน์</div>
+                <div class="item-meta">Backend &amp; Database • Core Logic • Back-Office UI</div>
+                <ul>
+                    <li><b>Backend &amp; Database:</b> พัฒนาระบบหลังบ้านด้วย PHP และ MySQL ออกแบบโครงสร้างฐานข้อมูล (Database Schema) สำหรับจัดการสินค้า สต็อก ตำแหน่งในคลัง (Zone/Rack/Shelf) และระบบคำสั่งซื้อ</li>
+                    <li><b>Core Logic &amp; Algorithm:</b> เขียนโค้ดจัดการระบบสต็อกสินค้าแบบกลุ่ม (Batch Update) และฟังก์ชันคำนวณต้นทุน/ค่าจัดส่ง พร้อมระบบรักษาความปลอดภัยและการยืนยันตัวตนด้วย Session</li>
+                    <li><b>UX/UI:</b> ออกแบบหน้าจอให้รองรับการตรวจสอบและปรับปรุงสต็อกแบบกลุ่ม เพื่อความสะดวกรวดเร็วในการจัดการคลังสินค้า</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <h2>ทักษะ &amp; เครื่องมือ</h2>
+            <div style="margin-top: 6px;">
+                <span class="tech-tag">HTML / HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">SQL / MySQL / Oracle</span>
+                <span class="tech-tag">Linux</span>
+                <span class="tech-tag">Visual Studio Code</span>
+                <span class="tech-tag">Git / GitHub</span>
+                <span class="tech-tag">System Analysis</span>
+                <span class="tech-tag">UI/UX &amp; Figma</span>
+            </div>
+        </div>
+
+        <div class="section-box" style="margin-bottom: 0;">
+            <h2>การศึกษา</h2>
+            <div class="item-block">
+                <div class="item-title">มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี (RMUTT)</div>
+                <div class="item-meta">2567 - ปัจจุบัน | GPA: 3.46</div>
+                <div style="font-size: 14px;">สาขาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์และเทคโนโลยี</div>
+            </div>
+            <div class="item-block">
+                <div class="item-title">โรงเรียนปลวกแดงพิทยาคม</div>
+                <div class="item-meta">2565 - 2567 | GPA: 3.53</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
